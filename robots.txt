@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://fainsitech.com/sitemap.xml
